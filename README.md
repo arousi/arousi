@@ -13,6 +13,7 @@ sanad@personal:~$ cat about.txt
                  and datasets nobody else had published
   languages      python · dart · typescript · java
   location       Tripoli, Libya
+  website        https://sanad.id.ly
 ```
 
 This is my personal half of GitHub — student-facing archives, community repos, and
@@ -74,7 +75,8 @@ Repos that exist so the next batch of students doesn't start from zero.
 ## `$ contact`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanadalarousi)
-[![Work](https://img.shields.io/badge/work%20%2F%20platform-@swe--sanad-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/swe-sanad)
+[![![Portfolio](https://img.shields.io/badge/sanad.id.ly-2196F3?style=flat-square&logo=googlechrome&logoColor=white)](https://sanad.id.ly)
+[Work](https://img.shields.io/badge/work%20%2F%20platform-@swe--sanad-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/swe-sanad)
 
 ```console
 sanad@personal:~$ exit
